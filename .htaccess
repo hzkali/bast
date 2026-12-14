@@ -1,0 +1,23 @@
+# Temiz adresler: .html uzantısı adres çubuğunda görünmez
+Options -MultiViews -Indexes
+DirectorySlash Off
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# 1) Eski .html adreslerini kalıcı olarak temiz adrese yönlendir
+#    /hakkimda.html -> /hakkimda   ,   /index.html -> /
+RewriteCond %{THE_REQUEST} \s/+(.*?/)?index\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# 2) Uzantısız adresi ilgili .html dosyasından sun
+#    (aynı adda klasör olsa bile, ör. /blog -> blog.html)
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+# 3) Klasör adresleri için sondaki eğik çizgiyi ekle (ör. /blog-detay/)
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.*)$ /$1/ [R=301,L]
