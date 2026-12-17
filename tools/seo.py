@@ -4,6 +4,10 @@
 Çalıştırma (proje kökünden):  python tools/seo.py
 Tekrar çalıştırılabilir: <!-- SEO --> ... <!-- /SEO --> bloğunu yeniler,
 ayrıca sitemap.xml ve robots.txt dosyalarını yeniden yazar.
+
+ÖNEMLİ: Bu betikten sonra mutlaka  node scripts/olustur.mjs  çalıştırın;
+tarif / kalori cetveli / yasal sayfaları ve sitemap'teki adreslerini o ekler.
+(Vercel her dağıtımda olustur.mjs'yi zaten çalıştırır.)
 """
 import html
 import json

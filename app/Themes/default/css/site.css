@@ -1,0 +1,210 @@
+/* =====================================================================
+   Site geneli: mobil uyum, erişilebilirlik, header/menü, çerez onayı.
+   Tüm sayfalarda tema CSS'lerinden sonra yüklenir.
+   ===================================================================== */
+:root{
+  --mb-pembe:#ff6caf;          /* marka rengi (arka plan/vurgu) */
+  --mb-pembe-koyu:#c2185b;     /* beyaz zeminde metin ve buton için (WCAG AA) */
+  --mb-pembe-acik:#fff3f8;
+  --mb-metin:#2b2b2b;
+  --mb-metin-2:#555;
+  --mb-header-h:72px;
+  --mb-radius:16px;
+}
+
+/* ---------------- temel ---------------- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--mb-header-h) + 12px)}
+body{font-size:16px;line-height:1.65;color:var(--mb-metin)}
+.body{overflow-x:clip}
+p{line-height:1.7}
+img,video,svg,canvas,iframe{max-width:100%}
+img,video{height:auto}
+h1{font-size:clamp(1.7rem,1.25rem + 2.2vw,2.6rem);line-height:1.2}
+h2{font-size:clamp(1.4rem,1.1rem + 1.5vw,2.1rem);line-height:1.25}
+h3{font-size:clamp(1.15rem,1rem + .8vw,1.5rem);line-height:1.3}
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),select,textarea{font-size:max(16px,1em)}
+.mb-atla{position:absolute;left:12px;top:-60px;z-index:2000;padding:12px 18px;border-radius:10px;background:#fff;color:var(--mb-pembe-koyu);font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.2);transition:top .2s}
+.mb-atla:focus{top:12px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid var(--mb-pembe-koyu);outline-offset:2px}
+
+/* kontrast: beyaz zemindeki pembe metinler */
+#header .header-nav-main nav > ul > li > a.active,#header .header-nav-main nav > ul > li > a:hover{color:var(--mb-pembe-koyu)!important}
+.page-header h1{word-break:break-word}
+
+/* kapsayıcısız satırların yatay taşmasını önle */
+section.beslenme-programi > .row,.main + section > .row,section.section-height-3 > .row{margin-left:0;margin-right:0}
+.rev_slider_wrapper{max-width:100%}
+
+/* ---------------- header: ince ve yapışkan ---------------- */
+#header{position:sticky;top:0;z-index:1030;background:#fff;transition:box-shadow .25s}
+html.mb-kaydi #header{box-shadow:0 6px 20px rgba(0,0,0,.08)}
+#header .header-body{position:relative!important;top:auto!important}
+#header .header-btn-collapse-nav{min-width:48px;min-height:48px;display:none;align-items:center;justify-content:center;border-radius:12px;background:var(--mb-pembe-koyu);color:#fff;margin:0 0 0 8px}
+@media (max-width:991.98px){
+  #header .header-top{display:none}
+  #header .header-body{padding:0!important;min-height:0}
+  #header .header-container,#header .header-row{min-height:64px}
+  #header .header-btn-collapse-nav{display:inline-flex}
+  #header .mb-logo-mark svg{width:40px;height:40px}
+  #header .mb-logo-text strong{font-size:15px}
+  /* açılır menü paneli */
+  #header .header-nav-main{position:static!important;transform:none!important;filter:none!important;animation:none!important}
+  #header .header-nav-main nav{position:fixed;left:0;right:0;top:var(--mb-header-h);z-index:1029;max-height:calc(100vh - var(--mb-header-h));max-height:calc(100dvh - var(--mb-header-h));overflow-y:auto;overscroll-behavior:contain;
+    background:#fff;box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 16px calc(16px + env(safe-area-inset-bottom));margin:0!important;border-top:1px solid #f1e6ec}
+  #header .header-nav-main nav > ul{padding:0;margin:0}
+  #header .header-nav-main nav > ul > li{border-bottom:1px solid #f4ecf0}
+  #header .header-nav-main nav > ul > li:last-child{border-bottom:0}
+  #header .header-nav-main nav > ul > li > a{display:flex!important;align-items:center;min-height:52px;padding:10px 8px!important;font-size:15px!important;color:var(--mb-metin)!important;background:none!important}
+  #header .header-nav-main nav > ul > li > a.active{color:var(--mb-pembe-koyu)!important}
+  #header .header-nav-main nav > ul > li.mbx-nav-cta > a{justify-content:center;margin:12px 0 4px;border-radius:35px;background:var(--mb-pembe-koyu)!important;color:#fff!important}
+  html.mb-menu-acik #header{box-shadow:0 6px 20px rgba(0,0,0,.08)}
+}
+@media (min-width:992px) and (max-width:1199.98px){
+  #header .header-nav-main nav > ul > li > a{padding-left:7px!important;padding-right:7px!important;font-size:11.5px!important}
+}
+@media (min-width:992px){
+  #header .header-nav-main nav > ul > li.mbx-nav-cta > a{color:var(--mb-pembe-koyu)!important}
+}
+
+/* kaydırma kilidi (menü / panel / pencere açıkken) */
+html.mb-kilit,html.mb-kilit body{overflow:hidden}
+html.mb-kilit body{position:fixed;left:0;right:0;width:100%}
+
+/* ---------------- dokunma alanları ---------------- */
+@media (pointer:coarse),(max-width:991.98px){
+  .btn,.mbx-btn,.mb-btn,button:not(.mbx-chip):not(.close){min-height:44px}
+  .mbx-footer-links a,.mbx-footer-legal a,.mbx-footer-legal button{display:inline-flex;align-items:center;min-height:44px}
+  .mbx-footer-links li{margin-bottom:0!important}
+  .social-icons a,.mbx-footer-social{min-width:44px;min-height:44px}
+  .modal .close{min-width:44px;min-height:44px}
+}
+
+/* ---------------- liste ızgaraları: mobil 1, tablet 2, masaüstü 3 ---------------- */
+@media (min-width:768px) and (max-width:991.98px){
+  .mb-liste-izgara > [class*="col-md-4"]{flex:0 0 50%;max-width:50%}
+}
+
+/* ---------------- video ---------------- */
+.mp4-thumb,.video-sag video{aspect-ratio:16/9;width:100%;height:auto;object-fit:cover}
+.mp4-popup video{width:min(90vw,960px);aspect-ratio:16/9;height:auto;max-height:85vh}
+
+/* ---------------- modal ve paneller mobilde tam ekran ---------------- */
+@media (max-width:575.98px){
+  .modal-dialog{margin:0!important;max-width:none!important;min-height:100%;align-items:stretch}
+  .modal-content{min-height:100vh;min-height:100dvh;border-radius:0!important;border:0;padding-bottom:env(safe-area-inset-bottom)}
+}
+
+/* ---------------- footer: yasal bağlantılar ---------------- */
+.mbx-footer-legal{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 16px;margin:0;padding:0}
+.mbx-footer-legal a,.mbx-footer-legal button{font-size:13px;color:rgba(255,255,255,.75)!important;background:none;border:0;padding:0;cursor:pointer;font-family:inherit;text-decoration:underline;text-underline-offset:3px}
+.mbx-footer-legal a:hover,.mbx-footer-legal button:hover{color:#ff8cc1!important}
+#footer.mbx-footer .mbx-footer-title{font-size:15px}
+.mbx-footer-bottom p{color:rgba(255,255,255,.7)!important}
+@media (min-width:768px){.mbx-footer-bottom .container{flex-wrap:wrap}}
+@media (min-width:992px){.mbx-footer-legal{justify-content:flex-start}}
+
+/* ---------------- çerez bandı ---------------- */
+.mbc-bant{position:fixed;z-index:1060;left:0;right:0;bottom:0;background:#fff;color:var(--mb-metin);font-family:Poppins,"Open Sans",sans-serif;
+  padding:18px 18px calc(18px + env(safe-area-inset-bottom));padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right));
+  border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.18);transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.mbc-bant.is-visible{transform:none}
+.mbc-baslik{font-size:16px!important;font-weight:700;margin:0 0 6px;color:#222;display:flex;align-items:center;gap:8px}
+.mbc-baslik i{color:var(--mb-pembe-koyu)}
+.mbc-bant p{font-size:14.5px;line-height:1.55;margin:0 0 14px;color:var(--mb-metin-2)}
+.mbc-bant a,.mbc-modal a{color:var(--mb-pembe-koyu);font-weight:600;text-decoration:underline}
+.mbc-butonlar{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mbc-btn{min-height:48px;padding:10px 16px;border-radius:35px;border:2px solid var(--mb-pembe-koyu);background:var(--mb-pembe-koyu);color:#fff;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer;transition:filter .2s}
+.mbc-btn:hover{filter:brightness(1.08)}
+.mbc-btn-ikincil{background:#fff;color:var(--mb-pembe-koyu)}
+.mbc-link{display:block;width:100%;min-height:44px;margin-top:6px;background:none;border:0;color:var(--mb-pembe-koyu);font-weight:600;font-size:14.5px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-family:inherit}
+@media (min-width:768px){
+  .mbc-bant{left:24px;right:auto;bottom:24px;width:400px;border-radius:20px;padding:22px}
+}
+
+/* ---------------- çerez tercih penceresi ---------------- */
+.mbc-modal{position:fixed;inset:0;z-index:1070;background:rgba(25,12,20,.55);display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;transition:opacity .25s}
+.mbc-modal.is-visible{opacity:1}
+.mbc-modal[hidden]{display:none}
+.mbc-modal-kutu{width:100%;max-width:560px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;background:#fff;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:Poppins,"Open Sans",sans-serif;outline:0}
+.mbc-modal-bas{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 8px}
+.mbc-modal-bas h2{font-size:20px!important;margin:0;color:#222;font-weight:700}
+.mbc-kapat{width:44px;height:44px;border-radius:50%;border:0;background:#f6eef2;color:#333;cursor:pointer;font-size:18px}
+.mbc-modal-govde{padding:4px 20px 8px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.mbc-modal-govde > p{font-size:14.5px;color:var(--mb-metin-2)}
+.mbc-satir{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:14px 0;border-top:1px solid #f1e6ec}
+.mbc-satir h3{font-size:15.5px!important;margin:0 0 2px;font-weight:700;color:#222}
+.mbc-satir p{font-size:13.5px;margin:0;color:var(--mb-metin-2);line-height:1.5}
+.mbc-anahtar{position:relative;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;margin:0;min-width:56px;min-height:44px}
+.mbc-anahtar input{position:absolute;opacity:0;width:52px;height:30px;margin:0;cursor:pointer}
+.mbc-anahtar span{width:52px;height:30px;border-radius:30px;background:#cfc3c9;position:relative;transition:background .2s}
+.mbc-anahtar span:after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:transform .2s}
+.mbc-anahtar input:checked + span{background:var(--mb-pembe-koyu)}
+.mbc-anahtar input:checked + span:after{transform:translateX(22px)}
+.mbc-anahtar input:disabled + span{opacity:.6}
+.mbc-anahtar input:focus-visible + span{outline:3px solid var(--mb-pembe-koyu);outline-offset:2px}
+.mbc-anahtar em{font-size:11px;font-style:normal;color:#666}
+.mbc-modal-alt{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 20px calc(18px + env(safe-area-inset-bottom));border-top:1px solid #f1e6ec}
+@media (max-width:575.98px){
+  .mbc-modal{padding:0;align-items:stretch}
+  .mbc-modal-kutu{max-width:none;max-height:none;height:100%;border-radius:0;padding-top:env(safe-area-inset-top)}
+}
+
+/* ---------------- yazdırma ---------------- */
+@media print{
+  #header,#footer,.mbc-bant,.mbc-modal,.bkp-tab,.mbx-cta,.mbt-cta,.mbk-ogun-cubuk{display:none!important}
+}
+
+/* ---------------- hareketi azalt ---------------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .appear-animation{opacity:1!important;animation:none!important;transform:none!important}
+}
+
+/* Ana sayfa "Beslenme Programları" yarım daire düzeni yalnızca geniş ekranda çalışır;
+   992px altında ızgara: telefonda 2, tablette 3 sütun, görsel üstte */
+@media (max-width:991.98px){
+  .beslenme-programi .row > .col-md-4.d-md-block:not(.videolar){display:none!important}
+  .beslenme-programi .row > .videolar{flex:0 0 100%;max-width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px;padding-left:12px;padding-right:12px}
+  .beslenme-programi .row > .videolar + .videolar,.beslenme-programi .row > .videolar ~ .videolar{margin-top:22px}
+  .beslenme-programi .sol,.beslenme-programi .sag{float:none;width:auto!important;margin:0!important;text-align:center}
+  .beslenme-programi .sol > a,.beslenme-programi .sag > a{display:block}
+  .beslenme-programi .feature-box.custom-feature-box{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0}
+  .beslenme-programi .feature-box .feature-box-icon{order:-1;margin:0!important}
+  .beslenme-programi .feature-box .feature-box-info{padding:0!important;width:100%}
+  .beslenme-programi .sol .feature-box-info h4,.beslenme-programi .sag .feature-box-info h4{float:none;width:100%;margin:0!important;padding:4px 2px!important;font-size:14px!important;line-height:1.3!important;overflow-wrap:anywhere}
+  .beslenme-programi .sag .mbx-card-warn,.beslenme-programi .sol .mbx-card-warn{width:auto;margin:6px 0 0!important}
+}
+@media (min-width:576px) and (max-width:991.98px){
+  .beslenme-programi .row > .videolar{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:992px) and (max-width:1199.98px){
+  .beslenme-programi .sol:nth-child(1){margin-right:-30px}.beslenme-programi .sag:nth-child(1){margin-left:-30px}
+  .beslenme-programi .sol:nth-child(2){margin-right:10px}.beslenme-programi .sag:nth-child(2){margin-left:10px}
+  .beslenme-programi .sol:nth-child(3){margin-right:40px}.beslenme-programi .sag:nth-child(3){margin-left:40px}
+  .beslenme-programi .sol:nth-child(4){margin-right:30px}.beslenme-programi .sag:nth-child(4){margin-left:30px}
+  .beslenme-programi .feature-box-info h4{font-size:13px!important}
+}
+picture.mb-pic{display:contents}
+/* menü açıkken: hamburger → ✕, yan BKİ sekmesi gizli */
+html.mb-menu-acik #header .header-btn-collapse-nav i:before{content:"\f00d"}
+html.mb-menu-acik .bkp-tab{opacity:0;pointer-events:none}
+/* 992–1199px: menü tek satıra sığsın (köşe "iletişime geç" görseli gizli; menüde Başvuru zaten var) */
+@media (min-width:992px) and (max-width:1199.98px){
+  #header .iletisim-btn{display:none!important}
+  #header .header-nav-main nav > ul > li > a{padding-left:6px!important;padding-right:6px!important;font-size:11px!important;letter-spacing:0!important}
+  #header .mb-logo-text strong{font-size:16px}
+}
+/* telefonda hamburger sağa yaslı */
+@media (max-width:991.98px){
+  #header .header-btn-collapse-nav{margin-left:auto}
+  #header .header-column.justify-content-center{flex:1 1 auto}
+}
+/* koyu sayfa başlığında kırıntı okunur */
+.page-header .mb-kirinti a{color:#e9e9e9}
+.page-header .mb-kirinti [aria-current]{color:#fff}
+.page-header .mb-kirinti li+li:before{color:#bbb}
+@media (min-width:992px) and (max-width:1199.98px){
+  #header .header-body .row > .col-md-11{flex:0 0 100%;max-width:100%}
+  #header .header-body .row > .col-md-1{display:none}
+}

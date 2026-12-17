@@ -17,17 +17,17 @@
   var MIN = 15, MAX = 40; // gösterge aralığı
 
   var css = [
-    '.bkp-tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:1040;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 10px;border:0;border-radius:16px 0 0 16px;background:#fff;color:#f0489a;box-shadow:0 8px 30px rgba(0,0,0,.16);cursor:pointer;font-family:Poppins,sans-serif;transition:padding .25s,box-shadow .25s}',
+    '.bkp-tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:1040;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 10px;border:0;border-radius:16px 0 0 16px;background:#fff;color:#c2185b;box-shadow:0 8px 30px rgba(0,0,0,.16);cursor:pointer;font-family:Poppins,sans-serif;transition:padding .25s,box-shadow .25s}',
     '.bkp-tab:hover{padding-right:16px;box-shadow:0 10px 34px rgba(240,72,154,.35)}',
     '.bkp-tab:focus{outline:3px solid rgba(240,72,154,.35);outline-offset:2px}',
-    '.bkp-tab-ico{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#ff8cc1,#f0489a);color:#fff}',
+    '.bkp-tab-ico{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#d12a72,#ad1457);color:#fff}',
     '.bkp-tab-txt{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:800;font-size:13px;letter-spacing:2px}',
     '.bkp-backdrop{position:fixed;inset:0;z-index:1045;background:rgba(20,10,16,.45);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;backdrop-filter:blur(2px)}',
     '.bkp-panel{position:fixed;top:0;right:0;z-index:1050;width:420px;max-width:92vw;height:100%;background:#fff;box-shadow:-20px 0 50px rgba(0,0,0,.18);transform:translateX(105%);transition:transform .38s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;font-family:Poppins,sans-serif;color:#2a2a2a}',
     '.bkp-open .bkp-panel{transform:none}',
     '.bkp-open .bkp-backdrop{opacity:1;visibility:visible}',
     '.bkp-open .bkp-tab{opacity:0;pointer-events:none}',
-    '.bkp-head{padding:26px 26px 20px;background:linear-gradient(140deg,#ff8cc1 0%,#ff6caf 45%,#f0489a 100%);color:#fff;position:relative}',
+    '.bkp-head{padding:26px 26px 20px;background:linear-gradient(140deg,#d12a72 0%,#c2185b 50%,#ad1457 100%);color:#fff;position:relative}',
     '.bkp-head small{display:block;font-size:11px;letter-spacing:2px;font-weight:700;opacity:.9}',
     '.bkp-head h3{color:#fff;margin:4px 0 2px;font-size:22px;font-weight:800;line-height:1.2}',
     '.bkp-head p{margin:0;font-size:13px;opacity:.92;line-height:1.5}',
@@ -45,18 +45,18 @@
     '.bkp-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}',
     '.bkp-row label{margin:0;font-size:12px;font-weight:700;letter-spacing:1px;color:#555}',
     '.bkp-num{display:flex;align-items:center;gap:6px}',
-    '.bkp-num button{width:30px;height:30px;border:0;border-radius:9px;background:#fff;color:#f0489a;font-size:18px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}',
+    '.bkp-num button{width:30px;height:30px;border:0;border-radius:9px;background:#fff;color:#c2185b;font-size:18px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}',
     '.bkp-num button:hover{background:#ffe9f3}',
     '.bkp-num output{min-width:78px;text-align:center;font-size:18px;font-weight:800;color:#222}',
     '.bkp-num output span{font-size:12px;font-weight:600;color:#999;margin-left:2px}',
     '.bkp-range{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:#eee;outline:0;margin:4px 0 0}',
-    '.bkp-range::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid #f0489a;cursor:pointer;box-shadow:0 2px 8px rgba(240,72,154,.4)}',
-    '.bkp-range::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:5px solid #f0489a;cursor:pointer}',
+    '.bkp-range::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid #c2185b;cursor:pointer;box-shadow:0 2px 8px rgba(240,72,154,.4)}',
+    '.bkp-range::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:5px solid #c2185b;cursor:pointer}',
     '.bkp-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}',
     '.bkp-card{border-radius:14px;padding:12px 14px;background:#fff6fa;border:1px solid #ffe0ee}',
     '.bkp-card small{display:block;font-size:11px;color:#888;font-weight:600;margin-bottom:3px}',
     '.bkp-card strong{font-size:15px;color:#222}',
-    '.bkp-cta{display:block;text-align:center;padding:14px;border-radius:30px;background:linear-gradient(140deg,#ff8cc1,#f0489a);color:#fff!important;font-weight:700;text-decoration:none!important;box-shadow:0 8px 20px rgba(240,72,154,.3);transition:transform .2s}',
+    '.bkp-cta{display:block;text-align:center;padding:14px;border-radius:30px;background:linear-gradient(140deg,#d12a72,#ad1457);color:#fff!important;font-weight:700;text-decoration:none!important;box-shadow:0 8px 20px rgba(240,72,154,.3);transition:transform .2s}',
     '.bkp-cta:hover{transform:translateY(-2px)}',
     '.bkp-note{font-size:11px;color:#aaa;line-height:1.5;margin:14px 0 0;text-align:center}',
     '@media (max-width:767px){.bkp-tab{padding:12px 7px;gap:8px}.bkp-tab-ico{width:32px;height:32px}.bkp-tab-txt{font-size:11px}.bkp-head{padding:22px 20px 18px}.bkp-body{padding:18px 20px 22px}}',
@@ -82,7 +82,7 @@
       '<span class="bkp-tab-ico">' + icon + '</span><span class="bkp-tab-txt">BKİ HESAPLA</span>' +
     '</button>' +
     '<div class="bkp-backdrop"></div>' +
-    '<aside class="bkp-panel" id="bkpPanel" role="dialog" aria-modal="true" aria-labelledby="bkpTitle" aria-hidden="true">' +
+    '<aside class="bkp-panel" id="bkpPanel" role="dialog" aria-modal="true" aria-labelledby="bkpTitle" aria-hidden="true" inert>' +
       '<div class="bkp-head">' +
         '<small>HESAPLAMA ARACI</small>' +
         '<h3 id="bkpTitle">Beden Kütle İndeksi</h3>' +
@@ -135,7 +135,7 @@
 
     function paintRange(el) {
       var p = (el.value - el.min) / (el.max - el.min) * 100;
-      el.style.background = 'linear-gradient(90deg,#f0489a ' + p + '%,#eee ' + p + '%)';
+      el.style.background = 'linear-gradient(90deg,#c2185b ' + p + '%,#eee ' + p + '%)';
     }
 
     function update() {
@@ -164,6 +164,7 @@
       document.documentElement.classList.add('bkp-open');
       wrap.classList.add('bkp-open');
       panel.setAttribute('aria-hidden', 'false');
+      panel.removeAttribute('inert');
       tab.setAttribute('aria-expanded', 'true');
       setTimeout(function () { boy.focus(); }, 350);
     }
@@ -171,6 +172,7 @@
       wrap.classList.remove('bkp-open');
       document.documentElement.classList.remove('bkp-open');
       panel.setAttribute('aria-hidden', 'true');
+      panel.setAttribute('inert', '');
       tab.setAttribute('aria-expanded', 'false');
       if (lastFocus && lastFocus.focus) lastFocus.focus();
     }

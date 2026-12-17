@@ -1,0 +1,56 @@
+{
+  "resim/933740343_18039674252853039_7714538434611146826_n..jpg": {
+    "genislik": 3488,
+    "yukseklik": 4096,
+    "kaynaklar": [
+      {
+        "dosya": "resim/webp/munteha-bastem-1-480.webp",
+        "w": 480
+      },
+      {
+        "dosya": "resim/webp/munteha-bastem-1-960.webp",
+        "w": 960
+      },
+      {
+        "dosya": "resim/webp/munteha-bastem-1-1440.webp",
+        "w": 1440
+      }
+    ]
+  },
+  "resim/946700346_18040712693853039_6195209072385068229_n..jpg": {
+    "genislik": 1168,
+    "yukseklik": 1456,
+    "kaynaklar": [
+      {
+        "dosya": "resim/webp/munteha-bastem-2-480.webp",
+        "w": 480
+      },
+      {
+        "dosya": "resim/webp/munteha-bastem-2-960.webp",
+        "w": 960
+      },
+      {
+        "dosya": "resim/webp/munteha-bastem-2-1168.webp",
+        "w": 1168
+      }
+    ]
+  },
+  "resim/WhatsApp Image 2026-12-10 at 20.20.51.jpeg": {
+    "genislik": 1170,
+    "yukseklik": 1440,
+    "kaynaklar": [
+      {
+        "dosya": "resim/webp/munteha-bastem-3-480.webp",
+        "w": 480
+      },
+      {
+        "dosya": "resim/webp/munteha-bastem-3-960.webp",
+        "w": 960
+      },
+      {
+        "dosya": "resim/webp/munteha-bastem-3-1170.webp",
+        "w": 1170
+      }
+    ]
+  }
+}

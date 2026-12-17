@@ -83,8 +83,9 @@
     <!-- Mobile Metas -->
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
     <!-- Web Fonts  -->
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light%7CPlayfair+Display:400" rel="stylesheet" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,700,800,900&amp;display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light%7CPlayfair+Display:400&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light%7CPlayfair+Display:400&amp;display=swap" rel="stylesheet"></noscript>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,700,800,900&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css?family=Poppins:400,500,700,800,900&amp;display=swap" rel="stylesheet"></noscript>
     <!-- Vendor CSS -->
     <link rel="stylesheet" href="../app/Themes/default/vendor/bootstrap/css/bootstrap.css">
     <link rel="stylesheet" href="../app/Themes/default/vendor/fontawesome-free/css/all.min.css">
@@ -99,29 +100,20 @@
     <link rel="stylesheet" href="../app/Themes/default/css/theme-blog.css">
     <link rel="stylesheet" href="../app/Themes/default/css/theme-shop.css">
     <!-- Current Page CSS -->
-    <link rel="stylesheet" href="../app/Themes/default/vendor/rs-plugin/css/settings.css">
-    <link rel="stylesheet" href="../app/Themes/default/vendor/rs-plugin/css/layers.css">
-    <link rel="stylesheet" href="../app/Themes/default/vendor/rs-plugin/css/navigation.css">
     <!-- Demo CSS -->
     <!-- Skin CSS -->
     <link rel="stylesheet" href="../app/Themes/default/css/skins/skin-corporate-17.css?v=20261214">
     <!-- Theme Custom CSS -->
     <link rel="stylesheet" href="../app/Themes/default/css/custom.css">
-    <link rel="stylesheet" href="../app/Themes/default/css/basvuru-hesapla.css?v=20261217">
+    <link rel="stylesheet" href="../app/Themes/default/css/site.css?v=20261217d">
+    <link rel="stylesheet" href="../app/Themes/default/css/basvuru-hesapla.css?v=20261217d">
     <!-- Head Libs -->
     <script src="../app/Themes/default/vendor/modernizr/modernizr.min.js"></script>
-	<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-143011005-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'UA-143011005-1');
-</script>
 </head>
 
 <body data-url="https://muntehabastem.com.tr/">
+<a class="mb-atla" href="#icerik">İçeriğe geç</a>
     <div class="body">
         <header id="header" data-plugin-options="{'stickyEnabled': false, 'stickyEffect': 'shrink', 'stickyEnableOnBoxed': true, 'stickyEnableOnMobile': true, 'stickyStartAt': 120, 'stickyChangeLogo': true}">
             <div class="header-body border-top-0">
@@ -150,7 +142,7 @@
                                 </div>
                             </div>
                             <div class="col-md-1">
-                                <a href="../iletisim"><img src="../app/Themes/default/img/iletisime-gec.png" class="img-fluid position-absolute d-none d-md-block iletisim-btn" style="z-index: 999;" alt=""></a>
+                                <a href="../iletisim"><img decoding="async" loading="lazy" src="../app/Themes/default/img/iletisime-gec.png" class="img-fluid position-absolute d-none d-md-block iletisim-btn" style="z-index: 999;" alt="Şimdi iletişime geç"></a>
                             </div>
                         </div>
                     </div>
@@ -173,15 +165,15 @@
                                                 <div class="header-nav-main header-nav-main-square header-nav-main-dropdown-no-borders header-nav-main-dropdown-arrow header-nav-main-dropdown-center header-nav-main-dropdown-center-bottom header-nav-main-effect-3 header-nav-main-sub-effect-1">
                                                     <nav class="collapse">
                                                         <ul class="nav nav-pills flex-column flex-lg-row" id="mainNav">
-                                                            <li class="dropdown dropdown-mega order-1"> <a class="dropdown-item active" href="../">																		ANASAYFA																	</a> </li>
-                                                            <li class="dropdown order-2"> <a class="dropdown-item" href="../hakkimda">																		HAKKIMDA																	</a> </li>
-                                                            <li class="dropdown order-3"> <a class="dropdown-item" href="../beslenme-programlari">																		BESLENME PROGRAMLARI																	</a> </li>
-                                                            <li class="dropdown order-4"> <a class="dropdown-item" href="../#hesapla">BMI HESAPLA</a> </li>
-                                                            <li class="dropdown order-5"> <a class="dropdown-item" href="../iletisim#basvuru">BAŞVURU</a> </li>
-                                                            <li class="dropdown order-6"> <a class="dropdown-item" href="../instagram">																		INSTAGRAM																	</a> </li>
-                                                            <li class="dropdown order-9"> <a class="dropdown-item" href="../blog">																		BLOG																	</a> </li>
-                                                            <li class="dropdown order-12"> <a class="dropdown-item" href="../iletisim">																		İLETİŞİM																	</a> </li>
-                                                            
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../">ANA SAYFA</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../hakkimda">HAKKIMDA</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item active" href="../beslenme-programlari" aria-current="page">PROGRAMLAR</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../tarifler">TARİFLER</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../kalori-cetveli">KALORİ CETVELİ</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../#araclar">ARAÇLAR</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../blog">BLOG</a> </li>
+                                                            <li class="dropdown mbx-nav-cta"> <a class="dropdown-item" href="../iletisim#basvuru">BAŞVURU</a> </li>
+                                                            <li class="dropdown"> <a class="dropdown-item" href="../iletisim">İLETİŞİM</a> </li>
                                                         </ul>
                                                     </nav>
                                                 </div>
@@ -195,7 +187,7 @@
                     </div>
                 </div>
             </div>
-        </header><div role="main" class="main">
+        </header><div role="main" class="main" id="icerik">
 	<section class="page-header page-header-classic page-header-sm mb-0">
 		<div class="container">
 			<div class="row">
@@ -209,7 +201,7 @@
 			<div class="row">
 				<div class="col-md-8 thumb-info-side-image">
 					<div class="mb-2">
-						<span class="thumb-info thumb-info-side-image-wrapper thumb-info-no-borders mb-3"><span class="thumb-info-wrapper"><img src="../app/Addition/Thumbnail/thumbnaila4e4.jpg?resimyol=29.06.2019-b6e13e40dba22e3d4daa09dcb64f57715d1.jpg&amp;goster=1&amp;w=280&amp;h=460&amp;resize=1&amp;s=0&amp;th=1" class="img-fluid" alt=""></span></span>
+						<span class="thumb-info thumb-info-side-image-wrapper thumb-info-no-borders mb-3"><span class="thumb-info-wrapper"><img decoding="async" loading="lazy" src="../app/Addition/Thumbnail/thumbnaila4e4.jpg?resimyol=29.06.2019-b6e13e40dba22e3d4daa09dcb64f57715d1.jpg&amp;goster=1&amp;w=280&amp;h=460&amp;resize=1&amp;s=0&amp;th=1" class="img-fluid" alt="Diyetisyen Münteha Bastem"></span></span>
 						
 						<h2 class="text-color-dark font-weight-normal text-5 mb-0 mt-4 font-weight-extra-bold">DETOKS PROGRAMI</h2> </div>
 					<div class="mbx-alert" role="note"><i class="fas fa-exclamation-triangle" aria-hidden="true"></i><span><strong>Sağlık uyarısı:</strong> Detoks programı; gebelik ve emzirme döneminde, kronik hastalığı olan, düzenli ilaç kullanan veya 18 yaşından küçük kişiler için uygun değildir. Başlamadan önce mutlaka diyetisyeninize danışın.</span></div>
@@ -251,11 +243,11 @@ Kilo takibi yapıyor, doktorunuz tarafından yorumlanmış kan tahlili sonu&cced
 				</div>
 				<div class="col-md-4">
 										<div class="shadow rounded">
-						<a href="kilo-vermek-isteyenler"> <span class="thumb-info thumb-info-no-borders thumb-info-no-borders-rounded hover2">											<img src="../app/Addition/Thumbnail/thumbnailf3ac.jpg?resimyol=17.06.2019-fb46a6b623173404580b85dc6b7ec86a5d0.JPG&amp;goster=1&amp;w=350&amp;h=197&amp;resize=1&amp;s=0&amp;th=1" class="img-fluid" alt="">										</span>
+						<a href="kilo-vermek-isteyenler"> <span class="thumb-info thumb-info-no-borders thumb-info-no-borders-rounded hover2">											<img decoding="async" loading="lazy" src="../app/Addition/Thumbnail/thumbnailf3ac.jpg?resimyol=17.06.2019-fb46a6b623173404580b85dc6b7ec86a5d0.JPG&amp;goster=1&amp;w=350&amp;h=197&amp;resize=1&amp;s=0&amp;th=1" class="img-fluid" alt="Diyetisyen Münteha Bastem">										</span>
 							<h5 class="text-center py-3 font-weight-extra-bold beslenme-title">VIP KİLO VERME PROGRAMI</h5> </a>
 					</div>
 										<div class="shadow rounded">
-						<a href="mix-karma-danismanlik"> <span class="thumb-info thumb-info-no-borders thumb-info-no-borders-rounded hover2">											<img src="../app/Addition/Thumbnail/thumbnailf71f.jpg?resimyol=20.06.2019-5346329afddb6892d249d15610e090135d0.jpg&amp;goster=1&amp;w=350&amp;h=197&amp;resize=1&amp;s=0&amp;th=1" class="img-fluid" alt="">										</span>
+						<a href="mix-karma-danismanlik"> <span class="thumb-info thumb-info-no-borders thumb-info-no-borders-rounded hover2">											<img decoding="async" loading="lazy" src="../app/Addition/Thumbnail/thumbnailf71f.jpg?resimyol=20.06.2019-5346329afddb6892d249d15610e090135d0.jpg&amp;goster=1&amp;w=350&amp;h=197&amp;resize=1&amp;s=0&amp;th=1" class="img-fluid" alt="Diyetisyen Münteha Bastem">										</span>
 							<h5 class="text-center py-3 font-weight-extra-bold beslenme-title">MIX (KARMA) DANIŞMANLIK</h5> </a>
 					</div>
 									</div>
@@ -273,22 +265,23 @@ Kilo takibi yapıyor, doktorunuz tarafından yorumlanmış kan tahlili sonu&cced
                         <span class="mbx-footer-name"><strong>MÜNTEHA BASTEM</strong><small>UZMAN DİYETİSYEN</small></span>
                     </a>
                     <p class="mbx-footer-about">Kişiye özel, bilimsel ve sürdürülebilir beslenme programlarıyla sağlıklı yaşam yolculuğunuzda yanınızdayız.</p>
-                    <a href="https://www.instagram.com/dyt.muntehabastem/" target="_blank" rel="noopener" class="mbx-footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/dyt.muntehabastem/" target="_blank" rel="noopener" class="mbx-footer-social" aria-label="Instagram (yeni sekmede açılır)"><i class="fab fa-instagram" aria-hidden="true"></i></a>
                 </div>
                 <div class="col-6 col-lg-2 mbx-footer-col">
-                    <h5 class="mbx-footer-title">Menü</h5>
+                    <h2 class="mbx-footer-title">Menü</h2>
                     <ul class="mbx-footer-links">
                         <li><a href="../">Ana Sayfa</a></li>
                         <li><a href="../hakkimda">Hakkımda</a></li>
-                        <li><a href="../beslenme-programlari">Beslenme Programları</a></li>
-                        <li><a href="../#hesapla">BMI Hesapla</a></li>
+                        <li><a href="../beslenme-programlari">Programlar</a></li>
+                        <li><a href="../tarifler">Tarifler</a></li>
+                        <li><a href="../kalori-cetveli">Kalori Cetveli</a></li>
+                        <li><a href="../#araclar">Sağlıklı Yaşam Araçları</a></li>
                         <li><a href="../blog">Blog</a></li>
-                        <li><a href="../instagram">Instagram</a></li>
                         <li><a href="../iletisim">İletişim</a></li>
                     </ul>
                 </div>
                 <div class="col-6 col-lg-3 mbx-footer-col">
-                    <h5 class="mbx-footer-title">Programlar</h5>
+                    <h2 class="mbx-footer-title">Programlar</h2>
                     <ul class="mbx-footer-links">
                         <li><a href="../beslenme-programlari-detay/kilo-vermek-isteyenler">VIP Kilo Verme</a></li>
                         <li><a href="../beslenme-programlari-detay/mix-karma-danismanlik">Mix (Karma) Danışmanlık</a></li>
@@ -299,7 +292,7 @@ Kilo takibi yapıyor, doktorunuz tarafından yorumlanmış kan tahlili sonu&cced
                     </ul>
                 </div>
                 <div class="col-12 col-lg-3 mbx-footer-col">
-                    <h5 class="mbx-footer-title">İletişim</h5>
+                    <h2 class="mbx-footer-title">İletişim</h2>
                     <ul class="mbx-footer-contact">
                         <li><i class="far fa-envelope" aria-hidden="true"></i><a href="mailto:info@muntehabastem.com.tr">info@muntehabastem.com.tr</a></li>
                         <li><i class="fab fa-instagram" aria-hidden="true"></i><a href="https://www.instagram.com/dyt.muntehabastem/" target="_blank" rel="noopener">@dyt.muntehabastem</a></li>
@@ -312,6 +305,12 @@ Kilo takibi yapıyor, doktorunuz tarafından yorumlanmış kan tahlili sonu&cced
         <div class="mbx-footer-bottom">
             <div class="container">
                 <p>© <span class="mbx-yil">2026</span><script>document.currentScript.previousElementSibling.textContent=new Date().getFullYear()</script> <a href="../">MuntehaBastem.com.tr</a> · Tüm hakları saklıdır.</p>
+                <ul class="mbx-footer-legal">
+                    <li><a href="../kvkk">KVKK Aydınlatma Metni</a></li>
+                    <li><a href="../cerez-politikasi">Çerez Politikası</a></li>
+                    <li><a href="../gizlilik">Gizlilik Politikası</a></li>
+                    <li><button type="button" class="mbx-cerez-ac" data-cerez-tercih>Çerez Tercihleri</button></li>
+                </ul>
                 <p>Web Design: <a href="https://harpglobal.com.tr" target="_blank" rel="noopener">harpglobal.com.tr</a></p>
             </div>
         </div>
@@ -341,10 +340,7 @@ Kilo takibi yapıyor, doktorunuz tarafından yorumlanmış kan tahlili sonu&cced
     <script src="../app/Themes/default/vendor/vivus/vivus.min.js"></script>
     <!-- Theme Base, Components and Settings -->
     <script src="../app/Themes/default/js/theme.js"></script>
-    <script src="../app/Themes/default/js/costum.html"></script>
     <!-- Current Page Vendor and Views -->
-    <script src="../app/Themes/default/vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
-    <script src="../app/Themes/default/vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
     <!-- Theme Custom -->
     <script src="../app/Themes/default/js/custom.js"></script>
     <!-- Theme Initialization Files -->
@@ -354,47 +350,11 @@ Kilo takibi yapıyor, doktorunuz tarafından yorumlanmış kan tahlili sonu&cced
     <script src="../app/Themes/default/js/examples/examples.instafeed.js"></script>
     <script src="../app/Themes/default/js/examples/examples.gallery.js"></script>
 
-	<script>
-	if(GetCookie('cerez') !== 'popup' )	
-	{
-		jQuery(document).ready(function($){
-	  window.onload = function (){
-		$(".bts-popup").delay(1000).addClass('is-visible');
-		}
-	  
-		//open popup
-		$('.bts-popup-trigger').on('click', function(event){
-			event.preventDefault();
-			$('.bts-popup').addClass('is-visible');
-		});
-		
-		//close popup
-		$('.bts-popup').on('click', function(event){
-			if( $(event.target).is('.bts-popup-close') || $(event.target).is('.bts-popup') ) {
-				event.preventDefault();
-				$(this).removeClass('is-visible');
-			}
-		});
-		$(document).keyup(function(event){
-			if(event.which=='27'){
-				$('.bts-popup').removeClass('is-visible');
-			}
-		});
-		SetCookie('cerez','popup',1); 
-	});
-	}
-</script>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-155075059-1"></script>
-<script>
- window.dataLayer = window.dataLayer || [];
- function gtag(){dataLayer.push(arguments);}
- gtag('js', new Date());
 
- gtag('config', 'UA-155075059-1');
-</script>
 
-<script src="../app/Themes/default/js/bki-panel.js"></script>
+
+<script src="../app/Themes/default/js/bki-panel.js?v=20261217d"></script>
+<script src="../app/Themes/default/js/site.js?v=20261217d"></script>
 </body>
 
 

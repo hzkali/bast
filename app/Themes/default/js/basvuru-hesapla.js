@@ -236,6 +236,9 @@
       });
 
       check(form.elements.kvkk, form.elements.kvkk.checked ? '' : 'Devam etmek için KVKK onayını vermeniz gerekir.');
+      if (form.elements.saglik_riza) {
+        check(form.elements.saglik_riza, form.elements.saglik_riza.checked ? '' : 'Devam etmek için sağlık verilerinizin işlenmesine açık rıza vermeniz gerekir.');
+      }
       return ok;
     }
 
@@ -299,6 +302,7 @@
         'Uygun Saat Aralığı': optionText(form.elements.saat) || '-',
         'Mesaj / Not': form.elements.mesaj.value.trim() || '-',
         'KVKK Onayı': 'Verildi (' + new Date().toLocaleString('tr-TR') + ')',
+        'Sağlık Verisi Açık Rızası': form.elements.saglik_riza ? (form.elements.saglik_riza.checked ? 'Verildi' : 'Verilmedi') : '-',
         'Kaynak Sayfa': location.origin + location.pathname,
         _subject: 'Yeni Başvuru – ' + name + ' – ' + (program || 'Program seçilmedi'),
         _template: 'table',

@@ -1,0 +1,633 @@
+{
+  "_not": "Tarif içerikleri özgündür. Besin değerleri malzemelerden data/besinler.json ile otomatik hesaplanır. Süreler dakika cinsindendir.",
+  "surum": "1.0",
+  "kategoriler": [
+    "Kahvaltı",
+    "Ara öğün",
+    "Ana yemek",
+    "Çorba",
+    "Salata",
+    "Tatlı"
+  ],
+  "etiketler": [
+    "Glutensiz",
+    "Vegan",
+    "Yüksek protein",
+    "Düşük kalori"
+  ],
+  "tarifler": [
+    {
+      "id": 1,
+      "slug": "firinda-ispanakli-omlet-muffin",
+      "baslik": "Fırında Ispanaklı Omlet Muffin",
+      "gorsel": "",
+      "kisaAciklama": "Hafta içi sabahlar için önceden hazırlanabilen, proteini yüksek ve doyurucu mini omletler.",
+      "hazirlamaSuresi": 10,
+      "pisirmeSuresi": 20,
+      "porsiyon": 2,
+      "kategori": "Kahvaltı",
+      "etiketler": [
+        "Glutensiz",
+        "Yüksek protein"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 68,
+          "miktar": 4,
+          "birim": "adet"
+        },
+        {
+          "besinId": 11,
+          "miktar": 1,
+          "birim": "suBardagi",
+          "not": "ince doğranmış"
+        },
+        {
+          "besinId": 8,
+          "miktar": 0.5,
+          "birim": "adet",
+          "not": "küçük doğranmış"
+        },
+        {
+          "besinId": 81,
+          "miktar": 60,
+          "birim": "g",
+          "not": "ufalanmış"
+        },
+        {
+          "besinId": 135,
+          "miktar": 1,
+          "birim": "tatliKasigi",
+          "not": "kalıpları yağlamak için"
+        },
+        {
+          "besinId": null,
+          "ad": "Tuz, karabiber ve pul biber",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Fırını 180 °C'ye ısıtın ve 6 gözlü muffin kalıbını zeytinyağıyla hafifçe yağlayın.",
+        "Yumurtaları bir kapta çırpın, tuz ve baharatları ekleyin.",
+        "Ispanak, kırmızı biber ve peyniri yumurtalı karışıma ekleyip karıştırın.",
+        "Karışımı kalıplara eşit paylaştırın ve 18–20 dakika, üzeri hafif kızarana kadar pişirin.",
+        "Ilıdıktan sonra kalıptan çıkarın. Buzdolabında kapalı kapta 3 gün saklanabilir."
+      ],
+      "diyetisyenNotu": "Yanına bir dilim tam buğday ekmeği ve bol yeşillik ekleyerek dengeli bir kahvaltı tabağı oluşturabilirsiniz. Peynirin tuzlu olduğunu unutmayın, ek tuzu azaltın."
+    },
+    {
+      "id": 2,
+      "slug": "tarcinli-elmali-gece-yulafi",
+      "baslik": "Tarçınlı Elmalı Gece Yulafı",
+      "gorsel": "",
+      "kisaAciklama": "Akşamdan hazırlanıp sabah buzdolabından çıkarılan, lif ve protein dengesi iyi bir kahvaltı kasesi.",
+      "hazirlamaSuresi": 5,
+      "pisirmeSuresi": 0,
+      "porsiyon": 1,
+      "kategori": "Kahvaltı",
+      "etiketler": [],
+      "malzemeler": [
+        {
+          "besinId": 92,
+          "miktar": 4,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 73,
+          "miktar": 0.75,
+          "birim": "suBardagi"
+        },
+        {
+          "besinId": 77,
+          "miktar": 2,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 25,
+          "miktar": 0.5,
+          "birim": "adet",
+          "not": "rendelenmiş"
+        },
+        {
+          "besinId": 128,
+          "miktar": 1,
+          "birim": "tatliKasigi"
+        },
+        {
+          "besinId": 116,
+          "miktar": 2,
+          "birim": "adet",
+          "not": "kırılmış"
+        },
+        {
+          "besinId": null,
+          "ad": "Tarçın",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Yulaf, süt, yoğurt ve chia tohumunu kavanoz ya da kapaklı bir kapta karıştırın.",
+        "Rendelenmiş elmanın yarısını ve tarçını ekleyip tekrar karıştırın.",
+        "Kabın ağzını kapatıp en az 6 saat (tercihen bir gece) buzdolabında bekletin.",
+        "Servis ederken kalan elma ve ceviz ile süsleyin."
+      ],
+      "diyetisyenNotu": "Glutensiz beslenmeniz gerekiyorsa glutensiz sertifikalı yulaf kullanın. Tatlı ihtiyacını elma ve tarçın karşıladığı için ek şeker gerekmez."
+    },
+    {
+      "id": 3,
+      "slug": "kakaolu-hurma-toplari",
+      "baslik": "Kakaolu Hurma Topları",
+      "gorsel": "",
+      "kisaAciklama": "Şeker eklenmeden, hurmanın doğal tatlılığıyla hazırlanan pratik bir ara öğün.",
+      "hazirlamaSuresi": 15,
+      "pisirmeSuresi": 0,
+      "porsiyon": 8,
+      "kategori": "Ara öğün",
+      "etiketler": [
+        "Vegan",
+        "Düşük kalori"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 48,
+          "miktar": 8,
+          "birim": "adet",
+          "not": "çekirdekleri çıkarılmış"
+        },
+        {
+          "besinId": 117,
+          "miktar": 30,
+          "birim": "g"
+        },
+        {
+          "besinId": 92,
+          "miktar": 3,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 187,
+          "miktar": 1,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 131,
+          "miktar": 1,
+          "birim": "yemekKasigi",
+          "not": "üzeri için"
+        }
+      ],
+      "yapilis": [
+        "Hurmalar sertse 10 dakika ılık suda bekletip süzün.",
+        "Badem ve yulafı rondoda iri kum kıvamına gelene kadar çekin.",
+        "Hurma ve kakaoyu ekleyip hamur toparlanana kadar çalıştırın.",
+        "Karışımdan 8 eşit parça alıp yuvarlayın ve hindistan cevizine bulayın.",
+        "Buzdolabında 30 dakika dinlendirip servis edin."
+      ],
+      "diyetisyenNotu": "Besleyici olsa da enerji yoğunluğu yüksektir; ara öğünde 1–2 top yeterlidir."
+    },
+    {
+      "id": 4,
+      "slug": "baharatli-firin-nohut",
+      "baslik": "Baharatlı Fırın Nohut",
+      "gorsel": "",
+      "kisaAciklama": "Cips yerine tercih edilebilecek, çıtır, lifli ve bitkisel protein kaynağı bir atıştırmalık.",
+      "hazirlamaSuresi": 5,
+      "pisirmeSuresi": 30,
+      "porsiyon": 3,
+      "kategori": "Ara öğün",
+      "etiketler": [
+        "Vegan",
+        "Glutensiz",
+        "Düşük kalori"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 107,
+          "miktar": 1.5,
+          "birim": "suBardagi",
+          "not": "süzülmüş ve kurulanmış"
+        },
+        {
+          "besinId": 135,
+          "miktar": 1,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": null,
+          "ad": "Kimyon, toz kırmızı biber, tuz",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Fırını 200 °C'ye ısıtın.",
+        "Haşlanmış nohutları kağıt havluyla iyice kurulayın; nem kalırsa çıtırlaşmaz.",
+        "Zeytinyağı ve baharatlarla harmanlayıp yağlı kağıt serili tepsiye tek kat yayın.",
+        "Arada bir sallayarak 25–30 dakika, çıtırlaşana kadar pişirin.",
+        "Tepside soğumaya bırakın; soğudukça daha da çıtırlaşır."
+      ],
+      "diyetisyenNotu": "Lif içeriği yüksek olduğu için az miktarla tok tutar. Hazır baharat karışımlarında tuz oranına dikkat edin."
+    },
+    {
+      "id": 5,
+      "slug": "zerdecalli-kirmizi-mercimek-corbasi",
+      "baslik": "Zerdeçallı Kırmızı Mercimek Çorbası",
+      "gorsel": "",
+      "kisaAciklama": "Un ve tereyağı kullanmadan, sebzelerle kıvam verilen hafif ve doyurucu bir mercimek çorbası.",
+      "hazirlamaSuresi": 10,
+      "pisirmeSuresi": 30,
+      "porsiyon": 4,
+      "kategori": "Çorba",
+      "etiketler": [
+        "Vegan",
+        "Glutensiz"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 108,
+          "miktar": 1,
+          "birim": "suBardagi",
+          "not": "yıkanmış"
+        },
+        {
+          "besinId": 5,
+          "miktar": 1,
+          "birim": "adet",
+          "not": "doğranmış"
+        },
+        {
+          "besinId": 3,
+          "miktar": 1,
+          "birim": "adet",
+          "not": "doğranmış"
+        },
+        {
+          "besinId": 4,
+          "miktar": 0.5,
+          "birim": "adet",
+          "not": "çiğ olarak doğranmış"
+        },
+        {
+          "besinId": 135,
+          "miktar": 1,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 146,
+          "miktar": 6,
+          "birim": "suBardagi"
+        },
+        {
+          "besinId": 43,
+          "miktar": 0.5,
+          "birim": "adet",
+          "not": "suyu"
+        },
+        {
+          "besinId": null,
+          "ad": "Zerdeçal, kimyon, tuz",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Tencerede zeytinyağını ısıtıp soğanı yumuşayana kadar kavurun.",
+        "Havuç ve patatesi ekleyip 2–3 dakika çevirin.",
+        "Mercimek, zerdeçal ve suyu ekleyin; kaynayınca kısık ateşte 25 dakika pişirin.",
+        "Blenderdan geçirip kıvamını sıcak suyla ayarlayın, tuzunu ekleyin.",
+        "Limon ve kimyonla servis edin."
+      ],
+      "diyetisyenNotu": "Mercimek bitkisel protein ve demir kaynağıdır; limondaki C vitamini demirin emilimini destekler."
+    },
+    {
+      "id": 6,
+      "slug": "kinoali-akdeniz-salatasi",
+      "baslik": "Kinoalı Akdeniz Salatası",
+      "gorsel": "",
+      "kisaAciklama": "Renkli sebzeler ve kinoayla hazırlanan, öğle yemeğinde tek başına yenebilecek ferah bir salata.",
+      "hazirlamaSuresi": 15,
+      "pisirmeSuresi": 15,
+      "porsiyon": 3,
+      "kategori": "Salata",
+      "etiketler": [
+        "Vegan",
+        "Glutensiz"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 104,
+          "miktar": 1.5,
+          "birim": "suBardagi"
+        },
+        {
+          "besinId": 1,
+          "miktar": 2,
+          "birim": "adet",
+          "not": "küp doğranmış"
+        },
+        {
+          "besinId": 2,
+          "miktar": 1,
+          "birim": "adet",
+          "not": "küp doğranmış"
+        },
+        {
+          "besinId": 8,
+          "miktar": 0.5,
+          "birim": "adet"
+        },
+        {
+          "besinId": 17,
+          "miktar": 0.5,
+          "birim": "suBardagi",
+          "not": "ince kıyılmış"
+        },
+        {
+          "besinId": 145,
+          "miktar": 6,
+          "birim": "adet"
+        },
+        {
+          "besinId": 135,
+          "miktar": 2,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 43,
+          "miktar": 1,
+          "birim": "adet",
+          "not": "suyu"
+        },
+        {
+          "besinId": null,
+          "ad": "Tuz, nane, sumak",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Kinoayı bol suda yıkayıp paketteki talimata göre haşlayın ve soğumaya bırakın.",
+        "Sebzeleri küçük küpler halinde doğrayın, zeytinleri halka halka kesin.",
+        "Zeytinyağı, limon suyu, tuz, nane ve sumağı çırparak sosu hazırlayın.",
+        "Tüm malzemeleri geniş bir kapta sosla harmanlayın.",
+        "Buzdolabında 15 dakika dinlendirip servis edin."
+      ],
+      "diyetisyenNotu": "Protein değerini artırmak için porsiyon başına 1 haşlanmış yumurta ya da 2 yemek kaşığı nohut ekleyebilirsiniz."
+    },
+    {
+      "id": 7,
+      "slug": "ton-balikli-nohut-salatasi",
+      "baslik": "Ton Balıklı Nohut Salatası",
+      "gorsel": "",
+      "kisaAciklama": "Pişirme gerektirmeyen, 10 dakikada hazırlanan ve proteini yüksek bir öğle salatası.",
+      "hazirlamaSuresi": 10,
+      "pisirmeSuresi": 0,
+      "porsiyon": 2,
+      "kategori": "Salata",
+      "etiketler": [
+        "Yüksek protein",
+        "Glutensiz"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 65,
+          "miktar": 1,
+          "birim": "adet",
+          "not": "1 kutu, suyu süzülmüş"
+        },
+        {
+          "besinId": 107,
+          "miktar": 1,
+          "birim": "suBardagi"
+        },
+        {
+          "besinId": 16,
+          "miktar": 1,
+          "birim": "suBardagi"
+        },
+        {
+          "besinId": 5,
+          "miktar": 0.5,
+          "birim": "adet",
+          "not": "ince piyazlık"
+        },
+        {
+          "besinId": 1,
+          "miktar": 1,
+          "birim": "adet"
+        },
+        {
+          "besinId": 135,
+          "miktar": 1,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 43,
+          "miktar": 0.5,
+          "birim": "adet",
+          "not": "suyu"
+        },
+        {
+          "besinId": null,
+          "ad": "Tuz, karabiber, pul biber",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Soğanı ince doğrayıp biraz tuzla ovun ve yıkayıp süzün.",
+        "Domatesi küp doğrayın, rokayı iri parçalara ayırın.",
+        "Nohut, ton balığı, soğan ve domatesi bir kapta birleştirin.",
+        "Zeytinyağı, limon suyu ve baharatları ekleyip karıştırın.",
+        "Rokayı en son ekleyip hemen servis edin."
+      ],
+      "diyetisyenNotu": "Ton balığının suda olanını tercih etmek gereksiz yağ alımını azaltır. Gebelikte ton balığı tüketimini diyetisyeninizle planlayın."
+    },
+    {
+      "id": 8,
+      "slug": "firinda-sebzeli-tavuk",
+      "baslik": "Fırında Sebzeli Tavuk",
+      "gorsel": "",
+      "kisaAciklama": "Tek tepside hazırlanan, sebze ve yağsız proteinin dengeli olduğu pratik bir akşam yemeği.",
+      "hazirlamaSuresi": 15,
+      "pisirmeSuresi": 35,
+      "porsiyon": 4,
+      "kategori": "Ana yemek",
+      "etiketler": [
+        "Glutensiz",
+        "Yüksek protein"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 50,
+          "miktar": 500,
+          "birim": "g",
+          "not": "kuşbaşı doğranmış"
+        },
+        {
+          "besinId": 10,
+          "miktar": 1,
+          "birim": "adet"
+        },
+        {
+          "besinId": 8,
+          "miktar": 1,
+          "birim": "adet"
+        },
+        {
+          "besinId": 20,
+          "miktar": 200,
+          "birim": "g"
+        },
+        {
+          "besinId": 5,
+          "miktar": 1,
+          "birim": "adet"
+        },
+        {
+          "besinId": 75,
+          "miktar": 2,
+          "birim": "yemekKasigi",
+          "not": "marine için"
+        },
+        {
+          "besinId": 135,
+          "miktar": 2,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 6,
+          "miktar": 2,
+          "birim": "adet",
+          "not": "diş"
+        },
+        {
+          "besinId": null,
+          "ad": "Kekik, toz kırmızı biber, tuz, karabiber",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Tavukları yoğurt, ezilmiş sarımsak, 1 yemek kaşığı zeytinyağı ve baharatlarla marine edip 20 dakika bekletin.",
+        "Fırını 200 °C'ye ısıtın. Sebzeleri iri parçalar halinde doğrayın.",
+        "Sebzeleri kalan zeytinyağı ve tuzla harmanlayıp tepsiye yayın, tavukları aralarına yerleştirin.",
+        "Ara sıra karıştırarak 30–35 dakika, tavuklar pişip sebzeler kenarlardan kızarana kadar pişirin.",
+        "Yanına yoğurt ya da bulgur pilavı ile servis edin."
+      ],
+      "diyetisyenNotu": "Tabağınızın yarısını sebze, çeyreğini tavuk, çeyreğini tam tahıl oluşturacak şekilde porsiyonlayın."
+    },
+    {
+      "id": 9,
+      "slug": "limonlu-firin-somon-ve-brokoli",
+      "baslik": "Limonlu Fırın Somon ve Brokoli",
+      "gorsel": "",
+      "kisaAciklama": "Omega-3 açısından zengin somonun brokoliyle tek tepside pişirildiği hızlı bir ana yemek.",
+      "hazirlamaSuresi": 10,
+      "pisirmeSuresi": 20,
+      "porsiyon": 2,
+      "kategori": "Ana yemek",
+      "etiketler": [
+        "Glutensiz",
+        "Yüksek protein"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 59,
+          "miktar": 300,
+          "birim": "g",
+          "not": "2 fileto"
+        },
+        {
+          "besinId": 12,
+          "miktar": 300,
+          "birim": "g",
+          "not": "çiçeklerine ayrılmış"
+        },
+        {
+          "besinId": 43,
+          "miktar": 1,
+          "birim": "adet"
+        },
+        {
+          "besinId": 135,
+          "miktar": 1,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": 6,
+          "miktar": 2,
+          "birim": "adet",
+          "not": "diş, ince doğranmış"
+        },
+        {
+          "besinId": 24,
+          "miktar": 2,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": null,
+          "ad": "Tuz, karabiber",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Fırını 200 °C'ye ısıtın.",
+        "Brokoliyi zeytinyağının yarısı, sarımsak ve tuzla harmanlayıp tepsiye yayın; 8 dakika pişirin.",
+        "Somonları tepsiye ekleyin, kalan zeytinyağını sürün, tuz ve karabiber serpin; üzerine limon dilimleri koyun.",
+        "12 dakika daha, somon kolayca lif lif ayrılana kadar pişirin.",
+        "Dereotu ve taze sıkılmış limon suyuyla servis edin."
+      ],
+      "diyetisyenNotu": "Haftada 2 porsiyon yağlı balık tüketimi önerilir. Yanına haşlanmış patates ya da bulgur ekleyerek enerji ihtiyacınıza göre tamamlayabilirsiniz."
+    },
+    {
+      "id": 10,
+      "slug": "sekersiz-cilekli-yogurt-dondurmasi",
+      "baslik": "Şekersiz Çilekli Yoğurt Dondurması",
+      "gorsel": "",
+      "kisaAciklama": "Süzme yoğurt ve çilekle yapılan, ek şeker içermeyen ferahlatıcı bir tatlı.",
+      "hazirlamaSuresi": 10,
+      "pisirmeSuresi": 0,
+      "porsiyon": 4,
+      "kategori": "Tatlı",
+      "etiketler": [
+        "Glutensiz",
+        "Düşük kalori"
+      ],
+      "malzemeler": [
+        {
+          "besinId": 77,
+          "miktar": 300,
+          "birim": "g"
+        },
+        {
+          "besinId": 30,
+          "miktar": 1.5,
+          "birim": "suBardagi"
+        },
+        {
+          "besinId": 182,
+          "miktar": 1,
+          "birim": "yemekKasigi"
+        },
+        {
+          "besinId": null,
+          "ad": "Birkaç yaprak taze nane",
+          "miktar": null,
+          "birim": null
+        }
+      ],
+      "yapilis": [
+        "Çileklerin yarısını blenderdan geçirip püre haline getirin, diğer yarısını küçük doğrayın.",
+        "Süzme yoğurdu bal ve çilek püresiyle pürüzsüz olana kadar çırpın.",
+        "Doğranmış çilekleri ekleyip karıştırın ve karışımı kapaklı bir kaba alın.",
+        "Dondurucuda 3–4 saat bekletin; ilk 2 saat boyunca her 30 dakikada bir karıştırın.",
+        "Servisten 10 dakika önce dondurucudan çıkarın, nane ile süsleyin."
+      ],
+      "diyetisyenNotu": "Balı tamamen çıkararak şeker içeriğini daha da düşürebilirsiniz; olgun çilekler yeterli tatlılık sağlar. 1 yaşından küçük bebeklere bal verilmemelidir."
+    }
+  ]
+}
