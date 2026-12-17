@@ -25,8 +25,8 @@ BASE_KW = ["Münteha Bastem", "diyetisyen Münteha Bastem", "uzman diyetisyen", 
 PAGES = {
     "index.html": dict(
         title="Diyetisyen Münteha Bastem | Kişiye Özel Beslenme ve Diyet Programları",
-        desc="Uzman Diyetisyen Münteha Bastem ile kişiye özel, bilimsel ve sürdürülebilir beslenme programları: kilo verme, detoks, sporcu, gebelik, diyabet ve online diyet danışmanlığı.",
-        kw=["online diyetisyen", "diyet programı", "kişiye özel beslenme programı", "kilo verme",
+        desc="Uzman Diyetisyen Münteha Bastem ile kişiye özel beslenme programları ve online başvuru. Ücretsiz BMI ve günlük kalori hesaplama aracıyla ideal kilonuzu öğrenin.",
+        kw=["BMI hesaplama", "günlük kalori hesaplama", "online diyetisyen", "diyet programı", "kişiye özel beslenme programı", "kilo verme",
             "sağlıklı beslenme", "beslenme danışmanlığı", "online diyet", "detoks programı",
             "sporcu beslenmesi", "diyabet beslenmesi"],
         type="home"),
@@ -52,7 +52,7 @@ PAGES = {
         type="blog"),
     "iletisim.html": dict(
         title="İletişim | Diyetisyen Münteha Bastem – Randevu ve Danışmanlık",
-        desc="Diyetisyen Münteha Bastem ile iletişime geçin: beslenme programları, online diyet ve yüz yüze danışmanlık randevusu için e-posta, Instagram ve iletişim formu.",
+        desc="Diyetisyen Münteha Bastem ile iletişime geçin: online başvuru ve randevu formu, e-posta ve Instagram ile beslenme programları, online ve yüz yüze danışmanlık için ulaşın.",
         kw=["diyetisyen iletişim", "diyetisyen randevu", "online diyetisyen randevu",
             "Münteha Bastem iletişim", "diyet danışmanlığı randevu", "beslenme danışmanlığı"],
         type="contact"),
@@ -445,7 +445,14 @@ def main():
         ld = []
         if p["type"] == "home":
             ld = [{"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": BRAND_TITLE,
-                   "inLanguage": "tr-TR", "publisher": {"@id": SITE + "/#isletme"}}, business(), person()]
+                   "inLanguage": "tr-TR", "publisher": {"@id": SITE + "/#isletme"}}, business(), person(),
+                  {"@type": "WebApplication", "@id": SITE + "/#hesapla", "url": SITE + "/#hesapla",
+                   "name": "BMI ve Günlük Kalori Hesaplama",
+                   "description": "Beden kitle indeksi (BMI), bazal metabolizma hızı (Mifflin-St Jeor) ve günlük kalori ihtiyacını tarayıcıda hesaplayan ücretsiz araç.",
+                   "applicationCategory": "HealthApplication", "operatingSystem": "Tüm cihazlar (web tarayıcısı)",
+                   "browserRequirements": "JavaScript gerektirir", "inLanguage": "tr-TR", "isAccessibleForFree": True,
+                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"},
+                   "provider": {"@id": SITE + "/#isletme"}}]
         else:
             kind = {"about": "AboutPage", "contact": "ContactPage", "collection": "CollectionPage",
                     "blog": "Blog", "page": "WebPage"}[p["type"]]

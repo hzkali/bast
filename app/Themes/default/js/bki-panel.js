@@ -104,7 +104,7 @@
           '<div class="bkp-card"><small>Sağlıklı kilo aralığınız</small><strong class="bkp-ideal">–</strong></div>' +
           '<div class="bkp-card"><small>Hedefe uzaklık</small><strong class="bkp-diff">–</strong></div>' +
         '</div>' +
-        '<a class="bkp-cta" href="' + root + 'iletisim">Size özel program için iletişime geçin</a>' +
+        '<a class="bkp-cta" href="' + root + 'iletisim#basvuru">Kişisel programını almak için başvur</a>' +
         '<p class="bkp-note">BKİ genel bir göstergedir; kas oranı, yaş ve cinsiyet gibi etkenleri yansıtmaz. Hamileler, sporcular ve 18 yaş altı için uygun değildir.</p>' +
       '</div>' +
     '</aside>';

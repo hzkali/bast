@@ -110,3 +110,34 @@
     top: 20%;
   }
 }
+/* ===================== Footer (tüm sayfalar) ===================== */
+#footer.mbx-footer{background:linear-gradient(180deg,#2b1823 0%,#1e1118 100%);color:rgba(255,255,255,.72);font-family:Poppins,"Open Sans",sans-serif;font-size:14px;border-top:4px solid #ff6caf;padding:0;margin:0}
+#footer.mbx-footer a{color:rgba(255,255,255,.78);text-decoration:none;transition:color .2s}
+#footer.mbx-footer a:hover,#footer.mbx-footer a:focus{color:#ff8cc1}
+.mbx-footer-top{padding:48px 0 16px}
+.mbx-footer-col{margin-bottom:32px}
+.mbx-footer-brand{display:inline-flex;align-items:center;gap:12px;margin-bottom:16px}
+.mbx-footer-mark{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(150deg,#ff8cc1,#f0489a);color:#fff;font-weight:800;font-size:15px;letter-spacing:.5px;box-shadow:0 6px 18px rgba(240,72,154,.35)}
+.mbx-footer-name strong{display:block;color:#fff;font-size:16px;font-weight:700;letter-spacing:1px;line-height:1.2}
+.mbx-footer-name small{display:block;color:#ff8cc1;font-size:10px;font-weight:600;letter-spacing:3px;margin-top:3px}
+.mbx-footer-about{line-height:1.7;margin:0 0 18px;max-width:340px}
+#footer.mbx-footer .mbx-footer-social{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:18px;transition:background .2s,transform .2s}
+#footer.mbx-footer .mbx-footer-social:hover{background:#ff6caf;color:#fff;transform:translateY(-2px)}
+#footer.mbx-footer .mbx-footer-title{color:#fff;font-size:15px;font-weight:700;letter-spacing:.5px;margin:0 0 18px;padding-bottom:10px;position:relative}
+.mbx-footer-title:after{content:"";position:absolute;left:0;bottom:0;width:32px;height:3px;border-radius:3px;background:#ff6caf}
+.mbx-footer-links,.mbx-footer-contact{list-style:none;padding:0;margin:0}
+.mbx-footer-links li{margin-bottom:10px;line-height:1.4}
+.mbx-footer-contact li{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;line-height:1.5;word-break:break-word}
+.mbx-footer-contact i{color:#ff8cc1;width:16px;margin-top:3px;text-align:center}
+#footer.mbx-footer .mbx-footer-btn{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:11px 24px;border-radius:35px;background:linear-gradient(140deg,#ff8cc1 0%,#f0489a 100%);color:#fff;font-weight:700;font-size:13px;letter-spacing:.5px;box-shadow:0 8px 20px rgba(240,72,154,.3);transition:transform .2s}
+#footer.mbx-footer .mbx-footer-btn:hover{color:#fff;transform:translateY(-2px)}
+.mbx-footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:18px 0}
+.mbx-footer-bottom .container{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.mbx-footer-bottom p{margin:0;font-size:12.5px;color:rgba(255,255,255,.55)}
+@media (min-width:768px){
+  .mbx-footer-bottom .container{flex-direction:row;justify-content:space-between;text-align:left}
+}
+@media (min-width:992px){
+  .mbx-footer-top{padding:64px 0 24px}
+  .mbx-footer-col{margin-bottom:24px}
+}

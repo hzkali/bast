@@ -1,0 +1,18 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "muntehabastem.vercel.app" }],
+      "destination": "https://muntehabastem.com.tr/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.muntehabastem.com.tr" }],
+      "destination": "https://muntehabastem.com.tr/:path*",
+      "statusCode": 301
+    }
+  ]
+}
